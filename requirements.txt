@@ -1,0 +1,7 @@
+# requirements.txt  ←  for the Deploy API (runs on YOUR dev/server machine)
+# Install with:  pip install -r requirements.txt
+
+fastapi==0.115.0          # Web framework
+uvicorn==0.30.0           # ASGI server to run FastAPI
+paramiko==3.4.0           # Pure-Python SSH client (file transfer + remote commands)
+pydantic-settings==2.3.4  # Reads .env into typed Settings objects
